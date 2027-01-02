@@ -1,6 +1,6 @@
 # James Kurz
 
-[LinkedIn](https://www.linkedin.com/in/james-kurz) · [ORCID 0009-0005-1784-7675](https://orcid.org/0009-0005-1784-7675) · [james.kurz@gmail.com](mailto:james.kurz@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/james-kurz) · [ORCID 0009-0005-1784-7675](https://orcid.org/0009-0005-1784-7675) · [Palomar Registry](https://palomar-registry.org/?q=James+Kurz) · [james.kurz@gmail.com](mailto:james.kurz@gmail.com)
 
 Quick disclaimer up front: I'm not a math professor, a grad student, or part of a research lab. I'm a company builder with no formal math background at all. All of 2026 I've been AI-maxxing, building major applications for internal and external use and running AI and agentic swarms across pretty much everything I do.
 
@@ -79,8 +79,18 @@ Repository: [`math-finance`](https://github.com/jameskurz-personal/math-finance)
 ### Shared Lean 4 Library
 Reusable Lean 4.37.0 modules for probabilistic combinatorics, entropy inequalities, and factorial-moment central limit theorems live in [`lean-probcomb-clt`](https://github.com/jameskurz-personal/lean-probcomb-clt).
 
+### Palomar Registry
+Registered Lean 4 formalizations archived in the [Palomar Registry](https://palomar-registry.org/?q=James+Kurz):
+
+- [`PALOMAR-2026-12-25-000182`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000182): Random-graph Vizing fair-reception, negative-association, and analytic pair cores ([`jameskurz-filecoin/math`](https://github.com/jameskurz-filecoin/math/tree/main/lean/random-vizing)).
+- [`PALOMAR-2026-12-25-000174`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000174): Half-integral metric TSP on degree-cut graphs and cubic line graphs ([`jameskurz-filecoin/math`](https://github.com/jameskurz-filecoin/math/tree/main/lean/metric-tsp)).
+- [`PALOMAR-2026-12-25-000100`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000100): Star-swap potentials, Roman Vizing, and $k$-rainbow domination in Cartesian products ([`jameskurz-filecoin/math`](https://github.com/jameskurz-filecoin/math/tree/main/lean/integer-domination)).
+- [`PALOMAR-2026-12-25-000099`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000099): Antiprism full-simplex and series-parallel closing law for zero-doubling $4/3$ planar metric TSP ([`jameskurz-filecoin/math`](https://github.com/jameskurz-filecoin/math/tree/main/lean/metric-tsp)).
+- [`PALOMAR-2026-12-24-000167`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000167): Vizing's conjecture for distance-hereditary graphs ([`jameskurz-filecoin/math`](https://github.com/jameskurz-filecoin/math/tree/main/lean/vizing)).
+- [`PALOMAR-2026-12-24-000157`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000157): Integer domination on Cartesian products (Brešar–Henning–Klavžar for $k \ge 3$ and bounds for $k = 2$) ([`jameskurz-filecoin/math`](https://github.com/jameskurz-filecoin/math/tree/main/lean/integer-domination)).
+
 ## About
 
-**James Kurz** · Independent Researcher · [LinkedIn](https://www.linkedin.com/in/james-kurz) · [james.kurz@gmail.com](mailto:james.kurz@gmail.com) · [ORCID 0009-0005-1784-7675](https://orcid.org/0009-0005-1784-7675)
+**James Kurz** · Independent Researcher · [LinkedIn](https://www.linkedin.com/in/james-kurz) · [james.kurz@gmail.com](mailto:james.kurz@gmail.com) · [ORCID 0009-0005-1784-7675](https://orcid.org/0009-0005-1784-7675) · [Palomar Registry](https://palomar-registry.org/?q=James+Kurz)
 
 I conceive and direct this research program and take responsibility for its claims. AI systems contributed substantially to proof exploration, adversarial refereeing, exposition, deterministic verification scripts, and Lean 4 formalization. I have not checked every line of every written manuscript by hand, and these preprints have not yet undergone external human peer review. Each repository documents the exact boundary between kernel-checked Lean 4 theorems (under standard axioms only), deterministic finite verifiers, and paper-proved asymptotic arguments. Corrections are welcome at [james.kurz@gmail.com](mailto:james.kurz@gmail.com).
